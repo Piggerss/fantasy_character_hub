@@ -1,0 +1,23 @@
+<div class="character-card" id="<%= dom_id character %>">
+
+  <h2><%= character.name %></h2>
+
+  <p><strong>Class:</strong> <%= character.class_name %></p>
+  <p><strong>Race:</strong> <%= character.race %></p>
+  <p><strong>Level:</strong> <%= character.level %></p>
+
+  <div class="stats">
+    <div>
+      ❤️ HP: <%= character.hp %>
+      <div class="hp-bar">
+        <div class="hp-fill" style="width: <%= [character.hp, 100].min %>%"></div>
+      </div>
+    </div>
+  </div>
+
+  <p>🔮 Mana: <%= character.mana %></p>
+
+  <p><strong>Description:</strong></p>
+  <pre><%= character.description %></pre>
+
+</div>

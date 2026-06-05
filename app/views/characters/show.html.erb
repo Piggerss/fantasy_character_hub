@@ -1,0 +1,45 @@
+<p style="color: green"><%= notice %></p>
+
+<div>
+  <strong>Name:</strong>
+  <%= @character.name %>
+</div>
+
+<div>
+  <strong>Class:</strong>
+  <%= @character.class_name %>
+</div>
+
+<div>
+  <strong>Level:</strong>
+  <%= @character.level %>
+</div>
+
+<div>
+  <strong>Race:</strong>
+  <%= @character.race %>
+</div>
+
+<div>
+  <strong>HP:</strong>
+  <%= @character.hp %>
+</div>
+
+<div>
+  <strong>Mana:</strong>
+  <%= @character.mana %>
+</div>
+
+<div>
+  <strong>Description:</strong>
+  <pre><%= @character.description %></pre>
+</div>
+
+<div>
+  <%= link_to "Edit this character", edit_character_path(@character) %> |
+  <%= link_to "Back to characters", characters_path %>
+</div>
+
+<div>
+  <%= button_to "Destroy this character", @character, method: :delete %>
+</div>
